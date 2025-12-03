@@ -1,0 +1,29 @@
+{
+  "name": "noctua-ff-theme",
+  "displayName": "Noctua FF Theme",
+  "description": "A dark high contrast theme with black sidebar and dark gray editor",
+  "version": "1.0.0",
+  "publisher": "regis",
+  "author": {
+    "name": "Regis Camimura"
+  },
+  "license": "MIT",
+  "repository": {
+    "type": "git",
+    "url": "https://github.com/regiscamimura/noctua-ff-theme"
+  },
+  "engines": {
+    "vscode": "^1.60.0"
+  },
+  "categories": ["Themes"],
+  "keywords": ["theme", "dark", "high contrast", "noctua"],
+  "contributes": {
+    "themes": [
+      {
+        "label": "Noctua FF Theme",
+        "uiTheme": "hc-black",
+        "path": "./themes/noctua-ff-color-theme.json"
+      }
+    ]
+  }
+}
